@@ -1,0 +1,9 @@
+{
+  "name": "web-scraper",
+  "version": "1.0.0",
+  "description": "Extract data from websites for AI agents",
+  "settings": {
+    "enabled": true,
+    "debug": false
+  }
+}
